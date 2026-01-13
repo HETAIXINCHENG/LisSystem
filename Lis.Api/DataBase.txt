@@ -1,0 +1,3 @@
+﻿dotnet ef migrations add ParentId
+
+dotnet ef database update
